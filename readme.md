@@ -1,0 +1,1 @@
+dude, these two codes can do some serious things. if you have a 2009 computer, are brave, and want it to crash, go for it, man. but don't hold me responsible for what happens. i'm serious. if you buy this, you're the one who dared.
